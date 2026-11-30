@@ -21,7 +21,15 @@ import { buildOverdueReminders, confirmPendingAction, processVoiceTurn } from '.
 
 export function createApiApp(): express.Express {
   const app = express();
+  app.disable('x-powered-by');
   const db = getDb();
+
+  app.use((_req, res, next) => {
+    res.setHeader('X-Content-Type-Options', 'nosniff');
+    res.setHeader('X-Frame-Options', 'SAMEORIGIN');
+    res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+    next();
+  });
 
   const upload = multer({
     storage: multer.memoryStorage(),
