@@ -1,0 +1,21 @@
+services:
+  bolobill:
+    build:
+      context: .
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - TZ=Asia/Kolkata
+      - MOCK_AI=${MOCK_AI:-1}
+      - SARVAM_API_KEY=${SARVAM_API_KEY:-}
+      - GROQ_API_KEY=${GROQ_API_KEY:-}
+      - LLM_PROVIDER=${LLM_PROVIDER:-mock}
+      - STT_PROVIDER=${STT_PROVIDER:-mock}
+      - TTS_PROVIDER=${TTS_PROVIDER:-mock}
+      - DB_PATH=/data/bolobill.db
+    volumes:
+      - bolobill_data:/data
+
+volumes:
+  bolobill_data:

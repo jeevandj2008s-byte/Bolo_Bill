@@ -1,0 +1,6 @@
+{
+  "name": "Bolo-Bill",
+  "description": "Voice-first udhaar bookkeeper for Indian kirana shops in Kannada, Hindi, Marathi, Tamil, and English.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

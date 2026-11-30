@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#047857"/>
+  <rect x="36" y="36" width="440" height="440" rx="92" fill="none" stroke="#34D399" stroke-opacity="0.35" stroke-width="6"/>
+  <!-- Microphone Capsule -->
+  <rect x="206" y="108" width="100" height="168" rx="50" fill="#FFFFFF"/>
+  <!-- Mic Cradle -->
+  <path d="M164 236v28c0 50.8 41.2 92 92 92s92-41.2 92-92v-28" fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round"/>
+  <!-- Mic Stand -->
+  <path d="M256 356v52M200 408h112" fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round"/>
+  <!-- Rupee Badge -->
+  <circle cx="364" cy="148" r="52" fill="#F59E0B"/>
+  <path d="M342 130h44M342 146h44M352 130c14 0 22 6 22 16s-8 16-22 16l24 22" fill="none" stroke="#111827" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
